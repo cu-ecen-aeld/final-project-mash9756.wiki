@@ -39,9 +39,10 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
 
 ## Source Code Organization
 ### TODO: links to code repo's
-* Buildroot
+* [Buildroot](https://github.com/cu-ecen-aeld/final-project-mash9756)
 * Application Code
-  * multiple repos for different apps
+  * [VL6180X](https://github.com/mash9756/AESD-Final-VL6180X)
+  * [16x2 LCD](https://github.com/mash9756/AESD-Final-LCD)
 
 ## Schedule Page
 ### TODO: link to schedule wiki page
