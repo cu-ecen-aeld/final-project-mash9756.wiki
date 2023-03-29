@@ -10,7 +10,7 @@ This project will use Buildroot to generate a bootable embedded Linux platform.
 This project will be built for a [Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), which includes a Broadcom BCM2835 System On Chip. In this SoC are a variety of peripherals, as well as a single-core [ARM1176JZF-S processor.](https://datasheets.raspberrypi.com/bcm2835/bcm2835-peripherals.pdf)
 Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf) will be used to display ambient light data read from a [VL6180X Proximity and Light Sensor.](https://www.st.com/en/imaging-and-photonics-solutions/vl6180x.html) Please see the block diagram below for a system-level interconnect view.
 
-
+![System Block Diagram](https://github.com/cu-ecen-aeld/final-project-mash9756/blob/main/AESD-Final-BlockDiagram.jpg)
 
 ## Open Source Projects Used
 * [Drive an LCD 16x2 Display with Raspberry Pi](https://www.mbtechworks.com/projects/drive-an-lcd-16x2-display-with-raspberry-pi.html)
