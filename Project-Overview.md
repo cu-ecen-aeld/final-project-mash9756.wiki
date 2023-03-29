@@ -33,16 +33,14 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
 
 
 ## Shared Material
-### TODO: list of leveraged code from previous projects done for AESD
 * [Char Device Driver](https://github.com/cu-ecen-aeld/assignments-3-and-later-mash9756)
 * [Buildroot Base](https://github.com/cu-ecen-aeld/assignment-5-mash9756)
 
 ## Source Code Organization
-### TODO: links to code repo's
 * [Buildroot](https://github.com/cu-ecen-aeld/final-project-mash9756)
 * Application Code
   * [VL6180X](https://github.com/mash9756/AESD-Final-VL6180X)
   * [16x2 LCD](https://github.com/mash9756/AESD-Final-LCD)
 
 ## Schedule Page
-### TODO: link to schedule wiki page
+[click me!](https://github.com/cu-ecen-aeld/final-project-mash9756/wiki/Project-Schedule)
