@@ -1,7 +1,7 @@
 # Project Overview
 
 ## Summary
-The focus of this project is to combine and implement the knowledge gained throughout the semester in ECEN 5713. 
+The focus of this project is to combine and implement the knowledge gained throughout the semester in ECEN 5713. It will implement a character device driver to control an external 16x2 LCD display, as well as a device driver for an ambient light sensor. A Raspberry Pi Zero W will be used as the controlling device.
 
 ## Target Build System
 This project will use Buildroot to generate a bootable embedded Linux platform.
@@ -16,21 +16,32 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
   * Wiring and basic bring up for a standard 16x2 LCD Character Display
 * [Adafruit VL6180X Overview](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout/overview)
   * Wiring and basic bring up for the VL6180X
+* [Raspberry Pi Library for VL6180X](https://github.com/leachj/vl6180_p)
+  * Open source library for VL6180X
 
 ## Previously Discussed Content
 ### TODO: list of applicable content covered by AESD
+* Custom embedded Linux image creation using Buildroot
+* Character device driver creation and loading
 
 ## New Content
 ### TODO: list of newly introduced content needed for project
+* Interfacing with external devices
+  * I2C with VL6180X
+  * Parallel data bus with 16x2 LCD
+* Creating and running a custom Buildroot embedded Linux image for a target hardware platform
+
 
 ## Shared Material
 ### TODO: list of leveraged code from previous projects done for AESD
+* [Char Device Driver](https://github.com/cu-ecen-aeld/assignments-3-and-later-mash9756)
+* [Buildroot Base](https://github.com/cu-ecen-aeld/assignment-5-mash9756)
 
 ## Source Code Organization
 ### TODO: links to code repo's
 * Buildroot
 * Application Code
-* multiple repos for different apps
+  * multiple repos for different apps
 
 ## Schedule Page
 ### TODO: link to schedule wiki page
