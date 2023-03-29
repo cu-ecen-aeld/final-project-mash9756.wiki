@@ -11,7 +11,7 @@ This project will be built for a [Raspberry Pi Zero W](https://www.raspberrypi.c
 Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf) will be used to display ambient light data read from a [VL6180X Proximity and Light Sensor.](https://www.st.com/en/imaging-and-photonics-solutions/vl6180x.html) Please see the block diagram below for a system-level interconnect view.
 
 ## Open Source Projects Used
-* [Adafruit Character LCD Overview](https://learn.adafruit.com/character-lcds/overview)
+* [Drive an LCD 16x2 Display with Raspberry Pi](https://www.mbtechworks.com/projects/drive-an-lcd-16x2-display-with-raspberry-pi.html)
   * Wiring and basic bring up for a standard 16x2 LCD Character Display
 * [Adafruit VL6180X Overview](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout/overview)
   * Wiring and basic bring up for the VL6180X
