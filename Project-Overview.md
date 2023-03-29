@@ -14,6 +14,8 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
 ### TODO: link to referenced projects / source code
 * [Adafruit Character LCD Overview](https://learn.adafruit.com/character-lcds/overview)
   * Wiring and basic bring up for a standard 16x2 LCD Character Display
+* [Adafruit VL6180X Overview](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout/overview)
+  * Wiring and basic bring up for the VL6180X
 
 ## Previously Discussed Content
 ### TODO: list of applicable content covered by AESD
