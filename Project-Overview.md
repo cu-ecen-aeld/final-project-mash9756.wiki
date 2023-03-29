@@ -11,22 +11,24 @@ This project will be built for a [Raspberry Pi Zero W](https://www.raspberrypi.c
 Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com/datasheets/LCD/HD44780.pdf) will be used to display ambient light data read from a [VL6180X Proximity and Light Sensor.](https://www.st.com/en/imaging-and-photonics-solutions/vl6180x.html) Please see the block diagram below for a system-level interconnect view.
 
 ## Open Source Projects Used
-TODO: link to referenced projects / source code
+### TODO: link to referenced projects / source code
+* [Adafruit Character LCD Overview](https://learn.adafruit.com/character-lcds/overview)
+  * Wiring and basic bring up for a standard 16x2 LCD Character Display
 
 ## Previously Discussed Content
-TODO: list of applicable content covered by AESD
+### TODO: list of applicable content covered by AESD
 
 ## New Content
-TODO: list of newly introduced content needed for project
+### TODO: list of newly introduced content needed for project
 
 ## Shared Material
-TODO: list of leveraged code from previous projects done for AESD
+### TODO: list of leveraged code from previous projects done for AESD
 
 ## Source Code Organization
-TODO: links to code repo's
+### TODO: links to code repo's
 * Buildroot
 * Application Code
 * multiple repos for different apps
 
 ## Schedule Page
-TODO: link to schedule wiki page
+### TODO: link to schedule wiki page
