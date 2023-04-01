@@ -19,6 +19,8 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
   * Wiring and basic bring up for the VL6180X
 * [Raspberry Pi Library for VL6180X](https://github.com/leachj/vl6180_p)
   * Open source library for VL6180X
+* [BCM2835 Library](https://www.airspayce.com/mikem/bcm2835/index.html)
+  * hardware library for RPi Zero SoC BCM2835
 
 ## Previously Discussed Content
 * Custom embedded Linux image creation using Buildroot
