@@ -19,7 +19,7 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
   * Wiring and basic bring up for the VL6180X
 * [Raspberry Pi Library for VL6180X](https://github.com/leachj/vl6180_p)
   * Open source library for VL6180X
-* [WiringPi GPI C Library](https://github.com/WiringPi/WiringPi)
+* [WiringPi GPI0 C Library](https://github.com/WiringPi/WiringPi)
   * hardware library for RPi Zero GPIO in C
 
 ## Previously Discussed Content
@@ -31,7 +31,6 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
   * I2C with VL6180X
   * Parallel data bus with 16x2 LCD
 * Creating and running a custom Buildroot embedded Linux image for a target hardware platform
-
 
 ## Shared Material
 * [Char Device Driver](https://github.com/cu-ecen-aeld/assignments-3-and-later-mash9756)
