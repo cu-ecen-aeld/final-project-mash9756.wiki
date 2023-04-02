@@ -15,3 +15,17 @@
 | Sprint 2 | 🔴 | [Add LCD Package to Buildroot Image](https://github.com/cu-ecen-aeld/final-project-mash9756/issues/2) |
 | Sprint 2 | 🔴 | [Add VL6180X Package to Buildroot](https://github.com/cu-ecen-aeld/final-project-mash9756/issues/3) |
 | Sprint 3 | 🔴 | [Write VL6180X data to LCD Display](https://github.com/cu-ecen-aeld/final-project-mash9756/issues/5) |
+
+# Due Dates
+| Task | Status | Due Date |
+| Scrum 1 | --- | 4/5 |
+| Proposal | --- | 4/9 |
+| Scrum 2 | --- | 4/12 |
+| Proposal PR | --- | 4/15 |
+| Sprint 1 | --- | 4/16 |
+| Sprint 1 PR | --- | 4/22 |
+| Sprint 2 | --- | 4/23 |
+| Sprint 2 PR | --- | 4/29 |
+| Sprint 3 | --- | 4/30 |
+| Sprint 3 PR | --- | 5/3 |
+| Demo | --- | 5/3 |
