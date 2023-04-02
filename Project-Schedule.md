@@ -18,6 +18,7 @@
 
 # Due Dates
 | Task | Status | Due Date |
+| --- | --- | --- |
 | Scrum 1 | y | 4/5 |
 | Proposal | y | 4/9 |
 | Scrum 2 | y | 4/12 |
