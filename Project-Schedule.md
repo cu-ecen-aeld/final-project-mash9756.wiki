@@ -18,14 +18,14 @@
 
 # Due Dates
 | Task | Status | Due Date |
-| Scrum 1 |  | 4/5 |
-| Proposal |  | 4/9 |
-| Scrum 2 |  | 4/12 |
-| Proposal PR |  | 4/15 |
-| Sprint 1 |  | 4/16 |
-| Sprint 1 PR |  | 4/22 |
-| Sprint 2 |  | 4/23 |
-| Sprint 2 PR |  | 4/29 |
-| Sprint 3 |  | 4/30 |
-| Sprint 3 PR |  | 5/3 |
-| Demo |  | 5/3 |
+| Scrum 1 | y | 4/5 |
+| Proposal | y | 4/9 |
+| Scrum 2 | y | 4/12 |
+| Proposal PR | y | 4/15 |
+| Sprint 1 | y | 4/16 |
+| Sprint 1 PR | y | 4/22 |
+| Sprint 2 | y | 4/23 |
+| Sprint 2 PR | y | 4/29 |
+| Sprint 3 | y | 4/30 |
+| Sprint 3 PR | y | 5/3 |
+| Demo | y | 5/3 |
