@@ -43,4 +43,4 @@ Along with the RPi Zero W, a [HD44780 1602 LCD Display](https://www.sparkfun.com
   * [16x2 LCD](https://github.com/mash9756/AESD-Final-LCD)
 
 ## Schedule Page
-[click me!](https://github.com/cu-ecen-aeld/final-project-mash9756/wiki/Project-Schedule)
+[click me!](https://github.com/users/mash9756/projects/1/views/1?groupedBy%5BcolumnId%5D=39571608)
