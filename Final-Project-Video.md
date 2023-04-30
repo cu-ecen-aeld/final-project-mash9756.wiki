@@ -2,6 +2,8 @@
 This page provides an overview of my Final Project for ECEN 5713 - AESD
 
 # Video Outline
+[click me!]{https://drive.google.com/file/d/1nuh-uiOuUbNDKh6u0jcWTRzOrz_45GWv/view?usp=share_link}
+
 * Intro and overview of hardware / project functionality
 * Power on RPi Zero W and boot custom buildroot image
 * Show automated LCD init and ambient light reading on boot
